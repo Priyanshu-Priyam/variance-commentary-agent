@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# uploads & sqlite
+/uploads/
+*.db
+*.sqlite
+*.db*
+.env.local

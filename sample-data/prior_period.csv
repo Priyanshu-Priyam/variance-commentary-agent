@@ -1,0 +1,31 @@
+Account Code,Account Name,Balance
+1000,Cash and Cash Equivalents,2100000
+1100,Accounts Receivable,3450000
+1200,Inventory,1480000
+1300,Prepaid Expenses,310000
+1400,Other Current Assets,175000
+2000,Accounts Payable,1750000
+2100,Accrued Liabilities,720000
+2200,Short-term Debt,500000
+2300,Current Portion of Long-term Debt,250000
+3000,Common Stock,1000000
+3100,Retained Earnings,3900000
+4000,Revenue - North America,8500000
+4010,Revenue - EMEA,3100000
+4020,Revenue - APAC,10000000
+4030,Revenue - LATAM,870000
+5000,Cost of Goods Sold,9200000
+5100,Direct Labor,1950000
+5200,Manufacturing Overhead,1380000
+6000,Sales and Marketing,2100000
+6100,General and Administrative,1490000
+6200,Research and Development,850000
+6300,Professional Fees,540000
+6400,Payroll and Benefits,3900000
+6500,Rent and Facilities,780000
+6600,Depreciation and Amortization,340000
+6700,Travel and Entertainment,95000
+6800,Information Technology,420000
+6900,Insurance,210000
+7000,Interest Expense,180000
+7100,Other Income/Expense,30000
