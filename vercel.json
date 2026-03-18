@@ -1,0 +1,12 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "regions": ["sin1"],
+  "env": {
+    "AWS_BEARER_TOKEN_BEDROCK": "@aws_bearer_token_bedrock",
+    "BEDROCK_REGION": "ap-south-1",
+    "BEDROCK_MODEL_ID": "apac.anthropic.claude-sonnet-4-20250514-v1:0"
+  }
+}
